@@ -8,6 +8,10 @@ noRobotsIndex: true
 
 Mantener el equipamiento de los laboratorios y talleres de las distintas áreas académicas, mediante la planificación y ejecución de la mantención preventiva, mantención correctiva, inspecciones y calibraciones, para velar por el cumplimiento de las actividades prácticas que desarrollan los Estudiantes.
 
+## Documentos Relacionados
+
+* [procedimiento-gestion-de-recursos-de-aprendizaje.md](procedimiento-gestion-de-recursos-de-aprendizaje.md "mention")
+
 ## Descripción de las Actividades
 
 ### Generalidades
